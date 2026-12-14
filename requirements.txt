@@ -1,0 +1,10 @@
+youtube-transcript-api==1.2.6
+langchain-core==1.9.4
+langchain-text-splitters==1.2.0
+langchain-openai==1.8.9
+langchain-community==0.4.2
+faiss-cpu==1.16.1
+openai==3.69.0
+tiktoken==0.14.0
+python-dotenv==1.2.4
+requests==2.34.2
